@@ -33,6 +33,9 @@ The summary contains recordsChecked, findingCount, flaggedRecordCount, flaggedRe
 The downloadable native JSON, dataset row, profile, codes and input hashes are unchanged. All eight legacy MCP tools and their output schemas are unchanged. The new explanation is returned by a separate tool/schema; it is not inserted into the canonical paid report. This local buyer state is not a signed report or remote identity guarantee.
 
 SETUP
+
+Download the [v0.4.0 preview release](https://github.com/anytine123/csv-contract-preflight-mcp/releases/tag/v0.4.0)’s [`csv-contract-preflight-mcp-0.4.0.mcpb` bundle](https://github.com/anytine123/csv-contract-preflight-mcp/releases/download/v0.4.0/csv-contract-preflight-mcp-0.4.0.mcpb) and unzip it. Use the command below in your local MCP client with `APIFY_TOKEN` unset. Call `get_contract_template({"templateId":"inventory_v1"})` to inspect the inventory contract and fictional samples without starting an Apify run.
+
 Python>=3.11; standard library only. Run the unpacked release:
 python3 -I -B /absolute/path/to/offer_adapter.py
 Or install the package in your normal environment and use csv-contract-preflight-mcp.
